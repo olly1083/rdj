@@ -104,7 +104,15 @@ footer{text-align:center;color:#707b93;font-size:12px;padding:25px}
   function play(path){
     const game=games.find(g=>g.path===path);if(!game)return;
     currentUrl=PAGE_BASE+path.split("/").map(encodeURIComponent).join("/");
-    $("playing").textContent=game.name;$("player").src=currentUrl;$("modal").classList.add("open");document.body.style.overflow="hidden";
+    // Launch directly so restrictive third-party frames are not nested in the portal.
+    const tab=window.open("about:blank","_blank");
+    if(!tab){$("status").textContent="Allow pop-ups to launch games.";return;}
+    fetch(currentUrl).then(r=>r.text()).then(markup=>{
+      const doc=new DOMParser().parseFromString(markup,"text/html");
+      const frame=doc.querySelector("iframe[src]");
+      if(frame&&frame.getAttribute("src"))tab.location.replace(new URL(frame.getAttribute("src"),currentUrl).href);
+      else tab.location.replace(currentUrl);
+    }).catch(()=>tab.location.replace(currentUrl));
   }
   function close(){ $("player").src="about:blank";$("modal").classList.remove("open");document.body.style.overflow=""; }
   $("search").addEventListener("input",render);$("sort").addEventListener("change",render);
