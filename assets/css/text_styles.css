@@ -71,7 +71,7 @@
     display: block;
     color: #ff0000;
     font-family: 'Anton', sans-serif;
-    border-radius: 10px;
+    border-radius: 0;
     background: rgba(255,255,255);
     top: 17%;
     left: 27%;
@@ -90,7 +90,7 @@
     font-family: 'League Spartan', sans-serif;
     transform: translateX(-50%);
     line-height: 120%;
-    border-radius: 10px;
+    border-radius: 0;
     background: rgba(255,255,255,.2);
     padding: 20px;
 }
