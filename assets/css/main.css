@@ -11,7 +11,7 @@ body {
     text-rendering: optimizeLegibility !important;
     -webkit-font-smoothing: antialiased !important;
     scroll-behavior: smooth;
-    background: #1f2029 url("../img/bg.svg") repeat fixed center;
+    background: #111522;
 }
 
 .notbody{
@@ -27,7 +27,7 @@ body {
     text-rendering: optimizeLegibility !important;
     -webkit-font-smoothing: antialiased !important;
     scroll-behavior: smooth;
-    background: #1f2029 url("../img/bg.svg") repeat fixed center;
+    background: #111522;
 /* background shorthand  ===
     background-color: #1f2029;
     background: url("../img/bg.svg");
@@ -86,9 +86,9 @@ body {
     z-index: 1;
     visibility: hidden;
     background-color: white;
-    -moz-border-radius: 10px;
-    -webkit-border-radius: 10px;
-    border-radius: 10px;
+    -moz-border-radius: 0;
+    -webkit-border-radius: 0;
+    border-radius: 0;
     /*line-height: 1px;*/
     margin-top: -30px;
     left: 50%;
@@ -109,7 +109,7 @@ body {
     color: #fff;
     background-color: #D30000;
     border: none;
-    border-radius: 15px;
+    border-radius: 0;
     box-shadow: 0 9px #999;
 }
 
@@ -144,10 +144,10 @@ body {
     padding: .75rem;
     text-decoration: none;
     transition: all 235ms ease-in-out;
-    border-bottom-left-radius: 15px 255px;
-    border-bottom-right-radius: 225px 15px;
-    border-top-left-radius: 255px 15px;
-    border-top-right-radius: 15px 225px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
     user-select: none;
     -webkit-user-select: none;
     touch-action: manipulation;
