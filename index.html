@@ -7,22 +7,21 @@
 <title>Cool Stuff Ig</title>
 <style>
 :root{color-scheme:dark;--bg:#090b12;--panel:#111522;--panel2:#171d2d;--line:#252d42;--text:#f4f6ff;--muted:#9ba6bf;--accent:#9b7bff;--accent2:#5edbcb}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#28204a 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
 header{max-width:1250px;margin:auto;padding:34px 22px 18px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#10111a;font-weight:950;font-size:20px;box-shadow:0 8px 30px #8064ff44}
+.brand{display:flex;align-items:center;gap:13px}.logo{width:44px;height:44px;border-radius:0;background:var(--accent);display:grid;place-items:center;color:#10111a;font-weight:950;font-size:20px;box-shadow:0 8px 30px #8064ff44}
 h1{font-size:clamp(25px,4vw,38px);line-height:1.1;margin:0;letter-spacing:-1.2px}.sub{color:var(--muted);margin:5px 0 0}.topnote{color:var(--muted);font-size:13px}
 main{max-width:1250px;margin:auto;padding:10px 22px 60px}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 22px}
-input,select,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:11px 14px;outline:none}
+input,select,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:0;padding:11px 14px;outline:none}
 input{flex:1;min-width:210px}input:focus,select:focus{border-color:var(--accent)}button{cursor:pointer}button:hover{border-color:var(--accent);background:var(--panel2)}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.chip{padding:7px 12px;border-radius:999px;color:var(--muted);font-size:13px}.chip.active{background:#8d72ff22;border-color:var(--accent);color:#d7ccff}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.chip{padding:7px 12px;border-radius:0;color:var(--muted);font-size:13px}.chip.active{background:#8d72ff22;border-color:var(--accent);color:#d7ccff}
 .status{color:var(--muted);font-size:13px;margin:8px 0 16px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:15px}
-.game{min-width:0;background:linear-gradient(160deg,#171d2d,#101522);border:1px solid var(--line);border-radius:17px;overflow:hidden;transition:transform .16s,border-color .16s;position:relative}
-.game:hover{transform:translateY(-3px);border-color:#806bce}.cover{height:118px;background:linear-gradient(135deg,#282047,#182b3d);display:grid;place-items:center;font-size:34px;font-weight:800;color:#d9d2ff;letter-spacing:-2px}
+.game{min-width:0;background:#111522;border:1px solid var(--line);border-radius:0;overflow:hidden;transition:transform .16s,border-color .16s;position:relative}
+.game:hover{transform:translateY(-3px);border-color:#806bce}.cover{height:118px;background:#252d42;display:grid;place-items:center;font-size:34px;font-weight:800;color:#d9d2ff;letter-spacing:-2px}
 .info{padding:12px}.name{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.meta{font-size:12px;color:var(--muted);margin-top:4px}.play{width:100%;margin-top:11px;background:#8d72ff20;border-color:#806bce;color:#e4dcff;padding:8px}
-.fav{position:absolute;right:9px;top:9px;border:0;background:#090b12bb;padding:6px 9px;border-radius:10px;font-size:17px}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:55px 15px;background:var(--panel);border:1px dashed var(--line);border-radius:16px}
-footer{text-align:center;color:#707b93;font-size:12px;padding:25px}
-.modal{position:fixed;inset:0;background:#03040aeF;z-index:5;display:none;flex-direction:column;padding:14px}.modal.open{display:flex}.bar{display:flex;align-items:center;gap:10px;padding:0 0 12px}.bar strong{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar button{padding:8px 12px}.framewrap{flex:1;min-height:0;border:1px solid var(--line);border-radius:13px;overflow:hidden;background:#000}.framewrap iframe{width:100%;height:100%;border:0;background:#000}
+.fav{position:absolute;right:9px;top:9px;border:0;background:#090b12bb;padding:6px 9px;border-radius:0;font-size:17px}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:55px 15px;background:var(--panel);border:1px dashed var(--line);border-radius:0;color:#707b93;font-size:12px;padding:25px}
+.modal{position:fixed;inset:0;background:#03040aeF;z-index:5;display:none;flex-direction:column;padding:14px}.modal.open{display:flex}.bar{display:flex;align-items:center;gap:10px;padding:0 0 12px}.bar strong{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar button{padding:8px 12px}.framewrap{flex:1;min-height:0;border:1px solid var(--line);border-radius:0;overflow:hidden;background:#000}.framewrap iframe{width:100%;height:100%;border:0;background:#000}
 @media(max-width:600px){header{padding-top:24px}.topnote{display:none}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cover{height:94px}.info{padding:10px}.modal{padding:8px}}
 </style>
 </head>
@@ -49,6 +48,7 @@ footer{text-align:center;color:#707b93;font-size:12px;padding:25px}
   const PAGE_BASE = "https://" + OWNER + ".github.io/" + REPO + "/";
   const $ = id => document.getElementById(id);
   let games = [], filter = "all", currentUrl = "";
+  let recentlyPlayed = JSON.parse(localStorage.getItem("coolstuff-recent") || "[]");
   let favourites = new Set(JSON.parse(localStorage.getItem("coolstuff-favourites") || "[]"));
   const titleFromPath = path => {
     const file = path.split("/").pop().replace(/\.html?$/i,"");
@@ -65,9 +65,9 @@ footer{text-align:center;color:#707b93;font-size:12px;padding:25px}
     return "Other";
   };
   function renderFilters(){
-    const cats = ["All games","★ Favourites",...new Set(games.map(g=>g.category))];
+    const cats = ["All games","★ Favourites","Recently played",...new Set(games.map(g=>g.category))];
     $("filters").innerHTML = cats.map((c,i)=>{
-      const key = i===0?"all":i===1?"favourites":c;
+      const key = i===0?"all":i===1?"favourites":i===2?"recent":c;
       return '<button class="chip '+(filter===key?'active':'')+'" data-filter="'+escapeHtml(key)+'">'+escapeHtml(c)+'</button>';
     }).join("");
     $("filters").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.filter;renderFilters();render();}));
@@ -75,7 +75,7 @@ footer{text-align:center;color:#707b93;font-size:12px;padding:25px}
   function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
   function render(){
     const q=$("search").value.trim().toLowerCase(), sort=$("sort").value;
-    let list=games.filter(g=>(filter==="all"|| (filter==="favourites"?favourites.has(g.path):g.category===filter)) && (g.name.toLowerCase().includes(q)||g.category.toLowerCase().includes(q)));
+    let list=games.filter(g=>(filter==="all"|| (filter==="favourites"?favourites.has(g.path):filter==="recent"?recentlyPlayed.includes(g.path):g.category===filter)) && (g.name.toLowerCase().includes(q)||g.category.toLowerCase().includes(q)));
     if(sort==="az")list.sort((a,b)=>a.name.localeCompare(b.name));
     if(sort==="za")list.sort((a,b)=>b.name.localeCompare(a.name));
     if(sort==="new")list.reverse();
@@ -104,6 +104,9 @@ footer{text-align:center;color:#707b93;font-size:12px;padding:25px}
   function play(path){
     const game=games.find(g=>g.path===path);if(!game)return;
     currentUrl=PAGE_BASE+path.split("/").map(encodeURIComponent).join("/");
+    recentlyPlayed=[path,...recentlyPlayed.filter(p=>p!==path)].slice(0,30);
+    localStorage.setItem("coolstuff-recent",JSON.stringify(recentlyPlayed));
+    render();
     // Launch directly so restrictive third-party frames are not nested in the portal.
     const tab=window.open("about:blank","_blank");
     if(!tab){$("status").textContent="Allow pop-ups to launch games.";return;}
